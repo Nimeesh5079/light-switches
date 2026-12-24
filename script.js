@@ -1,9 +1,13 @@
-const btn = document.getElementById("bit");
+const buttons = document.querySelectorAll(".bit");
 
-btn.addEventListener("click", function () {
-    if (btn.textContent === "0") {
-        btn.textContent = "1";
-    } else {
-        btn.textContent = "0";
-    }
+buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+        if (btn.textContent === "0") {
+            btn.textContent = "1";
+        } else {
+            btn.textContent = "0";
+
+        }
+    });
+
 });
