@@ -1,6 +1,8 @@
 const buttons = document.querySelectorAll(".bit")
 // A: get the "total" span
 const totalSpan = document.getElementById("total");
+const letterSpan = document.getElementById("letter");
+
 // B: make sum, starting at 0
 let sum = 0;
 
@@ -20,5 +22,6 @@ buttons.forEach(function (btn) {
         }
         // E: show sum inside the span
         totalSpan.textContent = sum;
+        letterSpan.textContent = String.fromCharCode(sum);
     });
 });
