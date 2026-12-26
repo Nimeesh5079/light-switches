@@ -1,9 +1,8 @@
-const buttons = document.querySelectorAll(".bit")
-// A: get the "total" span
+const buttons = document.querySelectorAll(".bit"
 const totalSpan = document.getElementById("total");
 const letterSpan = document.getElementById("letter");
 
-// B: make sum, starting at 0
+
 let sum = 0;
 
 
