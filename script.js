@@ -28,3 +28,10 @@ buttons.forEach(function (btn) {
         }
     });
 });
+const grid = document.getElementById("grid");
+
+for (let i = 0; i < 64; i++) {
+    const box = document.createElement("div");
+    box.className = "box";
+    grid.appendChild(box);
+}
