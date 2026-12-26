@@ -35,6 +35,28 @@ for (let i = 0; i < 64; i++) {
     box.className = "box";
     box.addEventListener("click", function () {
         box.classList.toggle("on");
+        showRows();
     });
     grid.appendChild(box);
 }
+const rows = document.getElementById("rows");
+
+function showRows() {
+    const boxes = document.querySelectorAll(".box");
+    let text = "";
+
+    for (let i = 0; i < 64; i++) {
+        if (boxes[i].classList.contains("on")) {
+            text = text + "1";
+        } else {
+            text = text + "0";
+        }
+
+        if (i % 8 === 7) {
+            text = text + "\n";
+        }
+    }
+
+    rows.textContent = text;
+}
+showRows();
