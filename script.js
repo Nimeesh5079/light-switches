@@ -23,5 +23,8 @@ buttons.forEach(function (btn) {
         // E: show sum inside the span
         totalSpan.textContent = sum;
         letterSpan.textContent = String.fromCharCode(sum);
+        if (sum < 32 || sum === 127) {
+            letterSpan.textContent = "No short letters to show ";
+        }
     });
 });
