@@ -1,4 +1,4 @@
-const buttons = document.querySelectorAll(".bit"
+const buttons = document.querySelectorAll(".bit")
 const totalSpan = document.getElementById("total");
 const letterSpan = document.getElementById("letter");
 
