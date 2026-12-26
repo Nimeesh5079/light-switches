@@ -33,5 +33,8 @@ const grid = document.getElementById("grid");
 for (let i = 0; i < 64; i++) {
     const box = document.createElement("div");
     box.className = "box";
+    box.addEventListener("click", function () {
+        box.classList.toggle("on");
+    });
     grid.appendChild(box);
 }
